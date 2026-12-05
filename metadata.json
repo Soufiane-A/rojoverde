@@ -1,0 +1,6 @@
+{
+  "name": "RojoVerde Experiences",
+  "description": "Feel Casablanca. Live Football. Editorial football culture and travel booking platform in Casablanca, Morocco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
